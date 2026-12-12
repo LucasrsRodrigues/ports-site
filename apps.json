@@ -97,9 +97,11 @@
       "category": "produtividade",
       "color": "#EC4899",
       "description": "Histórico da área de transferência com busca, quadros fixos, pilha de colagem e respeito a senhas copiadas.",
-      "status": "soon",
+      "status": "released",
+      "version": "v1.0.0",
       "meta": [
-        "macOS 15+"
+        "macOS 15+",
+        "Universal"
       ]
     },
     {
