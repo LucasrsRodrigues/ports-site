@@ -1,62 +1,159 @@
 {
   "owner": "LucasrsRodrigues",
   "categories": [
-    { "id": "dev", "label": "Desenvolvimento" },
-    { "id": "seguranca", "label": "Segurança" },
-    { "id": "produtividade", "label": "Produtividade" },
-    { "id": "midia", "label": "Mídia e arquivos" },
-    { "id": "comunicacao", "label": "Comunicação" }
+    {
+      "id": "dev",
+      "label": "Desenvolvimento"
+    },
+    {
+      "id": "seguranca",
+      "label": "Segurança"
+    },
+    {
+      "id": "produtividade",
+      "label": "Produtividade"
+    },
+    {
+      "id": "midia",
+      "label": "Mídia e arquivos"
+    },
+    {
+      "id": "comunicacao",
+      "label": "Comunicação"
+    }
   ],
   "apps": [
     {
-      "id": "shellport", "name": "Shellport", "repo": "Shellport", "category": "dev", "color": "#3B82F6",
+      "id": "shellport",
+      "name": "Shellport",
+      "repo": "Shellport",
+      "category": "dev",
+      "color": "#3B82F6",
       "description": "Cliente SSH com hosts em cards, terminal em abas e divisões, SFTP lateral, túneis e chaves no Keychain com Touch ID.",
-      "status": "released", "version": "v0.1.1", "meta": ["macOS 15+", "Universal"]
+      "status": "released",
+      "version": "v0.1.1",
+      "meta": [
+        "macOS 15+",
+        "Universal"
+      ]
     },
     {
-      "id": "wireport", "name": "Wireport", "repo": "wireport", "category": "dev", "color": "#F97316",
+      "id": "wireport",
+      "name": "Wireport",
+      "repo": "wireport",
+      "category": "dev",
+      "color": "#F97316",
       "description": "Cliente HTTP para testar APIs: coleções, ambientes, autenticação herdada, scripts e importação do Postman.",
-      "status": "released", "version": "v1.0.0", "meta": ["macOS 15+", "Universal"]
+      "status": "released",
+      "version": "v1.0.0",
+      "meta": [
+        "macOS 15+",
+        "Universal"
+      ]
     },
     {
-      "id": "toolport", "name": "Toolport", "repo": "toolport", "category": "dev", "color": "#38BDF8",
+      "id": "toolport",
+      "name": "Toolport",
+      "repo": "toolport",
+      "category": "dev",
+      "color": "#38BDF8",
       "description": "Caixa de ferramentas offline para devs: formatadores, conversores, geradores de documentos BR e um laboratório de regex.",
-      "status": "dev", "meta": ["Design aprovado", "código em breve"]
+      "status": "soon",
+      "meta": [
+        "macOS 15+"
+      ]
     },
     {
-      "id": "keyport", "name": "Keyport", "repo": "keyport", "category": "seguranca", "color": "#8B5CF6",
+      "id": "keyport",
+      "name": "Keyport",
+      "repo": "keyport",
+      "category": "seguranca",
+      "color": "#8B5CF6",
       "description": "Códigos 2FA na barra de menu, com grupos, Touch ID, importação do Google Authenticator e contas de teste com senha.",
-      "status": "released", "version": "v1.0.2", "meta": ["macOS 15+", "Universal"]
+      "status": "released",
+      "version": "v1.0.2",
+      "meta": [
+        "macOS 15+",
+        "Universal"
+      ]
     },
     {
-      "id": "safeport", "name": "Safeport", "repo": "safeport", "category": "seguranca", "color": "#10B981",
+      "id": "safeport",
+      "name": "Safeport",
+      "repo": "safeport",
+      "category": "seguranca",
+      "color": "#10B981",
       "description": "Backup criptografado e incremental para várias nuvens, com restic e rclone por baixo. Recuperável mesmo sem o app.",
-      "status": "dev", "meta": ["Design aprovado", "Fase 0"]
+      "status": "dev",
+      "meta": [
+        "Design aprovado",
+        "Fase 0"
+      ]
     },
     {
-      "id": "clipport", "name": "Clipport", "repo": "clipport", "category": "produtividade", "color": "#EC4899",
+      "id": "clipport",
+      "name": "Clipport",
+      "repo": "clipport",
+      "category": "produtividade",
+      "color": "#EC4899",
       "description": "Histórico da área de transferência com busca, quadros fixos, pilha de colagem e respeito a senhas copiadas.",
-      "status": "released", "version": "v1.0.0", "meta": ["macOS 15+", "Universal"]
+      "status": "soon",
+      "meta": [
+        "macOS 15+"
+      ]
     },
     {
-      "id": "meetport", "name": "Meetport", "repo": "meetport", "category": "produtividade", "color": "#14B8A6",
+      "id": "meetport",
+      "name": "Meetport",
+      "repo": "meetport",
+      "category": "produtividade",
+      "color": "#14B8A6",
       "description": "Notas de reunião com transcrição e resumo feitos no próprio Mac. Nenhum áudio sai do computador.",
-      "status": "dev", "meta": ["macOS 26+", "Apple Silicon"]
+      "status": "soon",
+      "meta": [
+        "macOS 26+",
+        "Apple Silicon"
+      ]
     },
     {
-      "id": "mailport", "name": "Mailport", "repo": "mailport", "category": "comunicacao", "color": "#F05252",
+      "id": "mailport",
+      "name": "Mailport",
+      "repo": "mailport",
+      "category": "comunicacao",
+      "color": "#F05252",
       "description": "Gmail, Outlook, Zoho e Proton numa caixa só, com cor por conta, adiar, lembretes, regras e um visual com personalidade.",
-      "status": "beta", "version": "v0.0.1", "meta": ["macOS 26+"]
+      "status": "soon",
+      "meta": [
+        "macOS 26+"
+      ]
     },
     {
-      "id": "shotport", "name": "Shotport", "repo": "shotport", "category": "midia", "color": "#F59E0B",
+      "id": "shotport",
+      "name": "Shotport",
+      "repo": "shotport",
+      "category": "midia",
+      "color": "#F59E0B",
       "description": "Captura e gravação de tela: área, janela, rolagem, OCR, anotações, GIF e um estúdio para editar vídeos.",
-      "status": "released", "version": "v0.1.1", "meta": ["macOS 15+", "Universal"]
+      "status": "released",
+      "version": "v0.1.1",
+      "meta": [
+        "macOS 15+",
+        "Universal"
+      ]
     },
     {
-      "id": "pocketport", "name": "Pocketport", "repo": "pocketport", "category": "midia", "color": "#10B981",
+      "id": "pocketport",
+      "name": "Pocketport",
+      "repo": "pocketport",
+      "category": "midia",
+      "color": "#10B981",
       "description": "Arraste arquivos entre o Mac e celulares Android ou Kindles pelo cabo USB, sem instalar nada no aparelho.",
-      "status": "released", "version": "v1.0.0", "meta": ["macOS 15+", "Apple Silicon"]
+      "status": "released",
+      "version": "v1.0.0",
+      "meta": [
+        "macOS 15+",
+        "Apple Silicon"
+      ]
     }
   ]
 }

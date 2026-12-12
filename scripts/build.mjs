@@ -27,6 +27,9 @@ function actions(app) {
     return `<a class="action action--primary" href="${repo}/releases/tag/${app.version}">Baixar beta <span aria-hidden="true">↓</span></a>
           <a class="action" href="${repo}">GitHub <span aria-hidden="true">↗</span></a>`;
   }
+  if (app.status === "soon") {
+    return `<span class="action action--muted">Ainda não lançado</span>`;
+  }
   return `<a class="action action--primary" href="${repo}">Acompanhar no GitHub <span aria-hidden="true">↗</span></a>`;
 }
 
@@ -89,7 +92,7 @@ const parts = {
       description: a.description,
       operatingSystem: "macOS",
       applicationCategory: "UtilitiesApplication",
-      url: gh(a.repo),
+      ...(a.status === "soon" ? {} : { url: gh(a.repo) }),
       offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       ...(a.version ? { softwareVersion: a.version.replace(/^v/, "") } : {}),
     })),

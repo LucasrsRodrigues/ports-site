@@ -188,6 +188,7 @@ button { font: inherit; color: inherit; }
 .action:hover { color: var(--text-primary); }
 .action--primary { color: var(--beam); }
 .action--primary:hover { color: #F9D48E; }
+.action--muted, .action--muted:hover { font-family: var(--font-mono); font-weight: 400; font-size: 12px; color: var(--text-muted); }
 .card.is-hidden { display: none; }
 .card.is-leaving { opacity: 0; transform: scale(.96); }
 
