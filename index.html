@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ports: dez apps nativos para o seu Mac, sem assinatura</title>
+  <meta name="description" content="Ports é uma família de apps nativos para macOS, em Swift: SSH, HTTP, 2FA, captura de tela, área de transferência, e-mail, backup e mais. Gratuitos, de código aberto e com os seus dados no seu computador.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0A1020">
+  <link rel="canonical" href="https://lucasrsrodrigues.github.io/ports-site/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Ports: dez apps nativos para o seu Mac">
+  <meta property="og:description" content="Gratuitos, de código aberto e com os seus dados no seu computador.">
+  <meta property="og:url" content="https://lucasrsrodrigues.github.io/ports-site/">
+  <meta property="og:image" content="https://lucasrsrodrigues.github.io/ports-site/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/js-flag.js"></script>
+  <script type="module" src="app.js"></script>
+  <!-- build:jsonld -->
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Shellport","description":"Cliente SSH com hosts em cards, terminal em abas e divisões, SFTP lateral, túneis e chaves no Keychain com Touch ID.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/Shellport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"0.1.1"},{"@type":"SoftwareApplication","name":"Wireport","description":"Cliente HTTP para testar APIs: coleções, ambientes, autenticação herdada, scripts e importação do Postman.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/wireport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"1.0.0"},{"@type":"SoftwareApplication","name":"Toolport","description":"Caixa de ferramentas offline para devs: formatadores, conversores, geradores de documentos BR e um laboratório de regex.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/toolport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"SoftwareApplication","name":"Keyport","description":"Códigos 2FA na barra de menu, com grupos, Touch ID, importação do Google Authenticator e contas de teste com senha.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/keyport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"1.0.2"},{"@type":"SoftwareApplication","name":"Safeport","description":"Backup criptografado e incremental para várias nuvens, com restic e rclone por baixo. Recuperável mesmo sem o app.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/safeport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"SoftwareApplication","name":"Clipport","description":"Histórico da área de transferência com busca, quadros fixos, pilha de colagem e respeito a senhas copiadas.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/clipport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"1.0.0"},{"@type":"SoftwareApplication","name":"Meetport","description":"Notas de reunião com transcrição e resumo feitos no próprio Mac. Nenhum áudio sai do computador.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/meetport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},{"@type":"SoftwareApplication","name":"Mailport","description":"Gmail, Outlook, Zoho e Proton numa caixa só, com cor por conta, adiar, lembretes, regras e um visual com personalidade.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/mailport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"0.0.1"},{"@type":"SoftwareApplication","name":"Shotport","description":"Captura e gravação de tela: área, janela, rolagem, OCR, anotações, GIF e um estúdio para editar vídeos.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/shotport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"0.1.1"},{"@type":"SoftwareApplication","name":"Pocketport","description":"Arraste arquivos entre o Mac e celulares Android ou Kindles pelo cabo USB, sem instalar nada no aparelho.","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","url":"https://github.com/LucasrsRodrigues/pocketport","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"softwareVersion":"1.0.0"}]}</script>
+        <!-- /build:jsonld -->
+</head>
+<body>
+  <a class="skip" href="#apps">Pular para os apps</a>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="logo" href="#topo" aria-label="Ports, início">
+        <svg class="logo__mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+          <circle cx="14" cy="14" r="11" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="14" cy="14" r="7" fill="currentColor" fill-opacity=".18"/>
+          <g fill="#0A1020"><circle cx="25" cy="14" r="1.3"/><circle cx="21.78" cy="21.78" r="1.3"/><circle cx="14" cy="25" r="1.3"/><circle cx="6.22" cy="21.78" r="1.3"/><circle cx="3" cy="14" r="1.3"/><circle cx="6.22" cy="6.22" r="1.3"/><circle cx="14" cy="3" r="1.3"/><circle cx="21.78" cy="6.22" r="1.3"/></g>
+        </svg>
+        <span>Ports</span>
+      </a>
+      <nav class="nav__links" id="menu" aria-label="Seções">
+        <a href="#apps">Apps</a>
+        <a href="#por-que">Por que Ports</a>
+        <a href="#instalar">Instalar</a>
+        <a class="btn btn--secondary" href="https://github.com/LucasrsRodrigues">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="nav__toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu" data-menu-toggle>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7h14M3 13h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__beam" aria-hidden="true"></div>
+      <p class="eyebrow reveal">Ports · apps nativos para Mac</p>
+      <h1 id="hero-title" class="hero__title reveal">Dez apps nativos para o seu Mac. Nenhuma assinatura.</h1>
+      <p class="hero__sub reveal">Ports é uma família de apps em Swift para quem vive no Mac: terminal, APIs, códigos 2FA, capturas, e-mail, backup. Gratuitos, de código aberto e com os seus dados no seu computador.</p>
+      <div class="hero__ctas reveal">
+        <a class="btn btn--primary" href="#apps">Ver os apps <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--secondary" href="https://github.com/LucasrsRodrigues">Perfil no GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <ul class="dock" aria-label="Os apps da família">
+        <!-- build:dock -->
+        <li><a class="dock__item" href="#app-shellport" style="--app:#3B82F6" data-name="Shellport"><img src="assets/icons/shellport.160.png" width="76" height="76" alt="Shellport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-wireport" style="--app:#F97316" data-name="Wireport"><img src="assets/icons/wireport.160.png" width="76" height="76" alt="Wireport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-toolport" style="--app:#38BDF8" data-name="Toolport"><img src="assets/icons/toolport.160.png" width="76" height="76" alt="Toolport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-keyport" style="--app:#8B5CF6" data-name="Keyport"><img src="assets/icons/keyport.160.png" width="76" height="76" alt="Keyport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-safeport" style="--app:#10B981" data-name="Safeport"><img src="assets/icons/safeport.160.png" width="76" height="76" alt="Safeport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-clipport" style="--app:#EC4899" data-name="Clipport"><img src="assets/icons/clipport.160.png" width="76" height="76" alt="Clipport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-meetport" style="--app:#14B8A6" data-name="Meetport"><img src="assets/icons/meetport.160.png" width="76" height="76" alt="Meetport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-mailport" style="--app:#F05252" data-name="Mailport"><img src="assets/icons/mailport.160.png" width="76" height="76" alt="Mailport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-shotport" style="--app:#F59E0B" data-name="Shotport"><img src="assets/icons/shotport.160.png" width="76" height="76" alt="Shotport" decoding="async"></a></li>
+        <li><a class="dock__item" href="#app-pocketport" style="--app:#10B981" data-name="Pocketport"><img src="assets/icons/pocketport.160.png" width="76" height="76" alt="Pocketport" decoding="async"></a></li>
+        <!-- /build:dock -->
+      </ul>
+      <p class="hero__hint">Passe o mouse num ícone para ver o nome · clique para ir ao card</p>
+      <dl class="stats">
+        <!-- build:stats -->
+        <div class="stat"><dt>apps na família</dt><dd data-count="10">10</dd></div>
+        <div class="stat"><dt>com release estável</dt><dd data-count="6">6</dd></div>
+        <div class="stat"><dt>Swift e SwiftUI</dt><dd>100%</dd></div>
+        <div class="stat"><dt>código aberto</dt><dd>GPL-3.0</dd></div>
+        <!-- /build:stats -->
+      </dl>
+    </section>
+
+    <section class="band band--sunken" id="por-que" aria-labelledby="pq-title">
+      <div class="container">
+        <p class="eyebrow">Por que Ports</p>
+        <h2 id="pq-title" class="h2">Feitos para o Mac, não adaptados para ele.</h2>
+        <ol class="principles">
+          <li class="principle"><span class="principle__n">01</span><h3>Nativo de verdade</h3><p>Swift e SwiftUI, sem Electron. Abre na hora, gasta pouca bateria e segue o visual do macOS, claro ou escuro.</p></li>
+          <li class="principle"><span class="principle__n">02</span><h3>Seus dados ficam aqui</h3><p>Segredos no Keychain, histórico em disco local, IA rodando no próprio Mac. Nada sobe para a nuvem sem você pedir.</p></li>
+          <li class="principle"><span class="principle__n">03</span><h3>Código aberto</h3><p>Licença GPL-3.0. Leia o código, compile você mesmo, abra uma issue ou mande uma melhoria no GitHub.</p></li>
+          <li class="principle"><span class="principle__n">04</span><h3>Sem assinatura</h3><p>Baixe o .dmg e use. Sem conta, sem plano mensal, sem limite de uso escondido.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="apps" aria-labelledby="apps-title">
+      <div class="container">
+        <p class="eyebrow">Os apps</p>
+        <h2 id="apps-title" class="h2 h2--narrow">Um app para cada canto do seu dia.</h2>
+        <div class="filters" role="radiogroup" aria-label="Filtrar por categoria" data-filters hidden>
+          <!-- build:filters -->
+        <button class="chip" type="button" role="radio" aria-checked="true" tabindex="0" data-filter="todos">Todos</button>
+          <button class="chip" type="button" role="radio" aria-checked="false" tabindex="-1" data-filter="dev">Desenvolvimento</button>
+          <button class="chip" type="button" role="radio" aria-checked="false" tabindex="-1" data-filter="seguranca">Segurança</button>
+          <button class="chip" type="button" role="radio" aria-checked="false" tabindex="-1" data-filter="produtividade">Produtividade</button>
+          <button class="chip" type="button" role="radio" aria-checked="false" tabindex="-1" data-filter="midia">Mídia e arquivos</button>
+          <button class="chip" type="button" role="radio" aria-checked="false" tabindex="-1" data-filter="comunicacao">Comunicação</button>
+        <!-- /build:filters -->
+        </div>
+        <div class="grid" data-grid>
+          <!-- build:cards -->
+        <article class="card" id="app-shellport" data-category="dev" style="--app:#3B82F6">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/shellport.160.png" width="72" height="72" alt="Shellport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Desenvolvimento</p>
+        <h3 class="card__name">Shellport</h3>
+        <p class="card__desc">Cliente SSH com hosts em cards, terminal em abas e divisões, SFTP lateral, túneis e chaves no Keychain com Touch ID.</p>
+        <p class="card__meta">v0.1.1<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Universal</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/Shellport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/Shellport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-wireport" data-category="dev" style="--app:#F97316">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/wireport.160.png" width="72" height="72" alt="Wireport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Desenvolvimento</p>
+        <h3 class="card__name">Wireport</h3>
+        <p class="card__desc">Cliente HTTP para testar APIs: coleções, ambientes, autenticação herdada, scripts e importação do Postman.</p>
+        <p class="card__meta">v1.0.0<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Universal</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/wireport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/wireport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-toolport" data-category="dev" style="--app:#38BDF8">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/toolport.160.png" width="72" height="72" alt="Toolport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--dev">Em desenvolvimento</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Desenvolvimento</p>
+        <h3 class="card__name">Toolport</h3>
+        <p class="card__desc">Caixa de ferramentas offline para devs: formatadores, conversores, geradores de documentos BR e um laboratório de regex.</p>
+        <p class="card__meta">Design aprovado<span aria-hidden="true">·</span>código em breve</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/toolport">Acompanhar no GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-keyport" data-category="seguranca" style="--app:#8B5CF6">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/keyport.160.png" width="72" height="72" alt="Keyport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Segurança</p>
+        <h3 class="card__name">Keyport</h3>
+        <p class="card__desc">Códigos 2FA na barra de menu, com grupos, Touch ID, importação do Google Authenticator e contas de teste com senha.</p>
+        <p class="card__meta">v1.0.2<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Universal</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/keyport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/keyport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-safeport" data-category="seguranca" style="--app:#10B981">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/safeport.160.png" width="72" height="72" alt="Safeport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--dev">Em desenvolvimento</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Segurança</p>
+        <h3 class="card__name">Safeport</h3>
+        <p class="card__desc">Backup criptografado e incremental para várias nuvens, com restic e rclone por baixo. Recuperável mesmo sem o app.</p>
+        <p class="card__meta">Design aprovado<span aria-hidden="true">·</span>Fase 0</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/safeport">Acompanhar no GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-clipport" data-category="produtividade" style="--app:#EC4899">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/clipport.160.png" width="72" height="72" alt="Clipport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Produtividade</p>
+        <h3 class="card__name">Clipport</h3>
+        <p class="card__desc">Histórico da área de transferência com busca, quadros fixos, pilha de colagem e respeito a senhas copiadas.</p>
+        <p class="card__meta">v1.0.0<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Universal</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/clipport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/clipport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-meetport" data-category="produtividade" style="--app:#14B8A6">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/meetport.160.png" width="72" height="72" alt="Meetport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--dev">Em desenvolvimento</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Produtividade</p>
+        <h3 class="card__name">Meetport</h3>
+        <p class="card__desc">Notas de reunião com transcrição e resumo feitos no próprio Mac. Nenhum áudio sai do computador.</p>
+        <p class="card__meta">macOS 26+<span aria-hidden="true">·</span>Apple Silicon</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/meetport">Acompanhar no GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-mailport" data-category="comunicacao" style="--app:#F05252">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/mailport.160.png" width="72" height="72" alt="Mailport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--beta">Beta</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Comunicação</p>
+        <h3 class="card__name">Mailport</h3>
+        <p class="card__desc">Gmail, Outlook, Zoho e Proton numa caixa só, com cor por conta, adiar, lembretes, regras e um visual com personalidade.</p>
+        <p class="card__meta">v0.0.1 beta<span aria-hidden="true">·</span>macOS 26+</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/mailport/releases/tag/v0.0.1">Baixar beta <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/mailport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-shotport" data-category="midia" style="--app:#F59E0B">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/shotport.160.png" width="72" height="72" alt="Shotport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Mídia e arquivos</p>
+        <h3 class="card__name">Shotport</h3>
+        <p class="card__desc">Captura e gravação de tela: área, janela, rolagem, OCR, anotações, GIF e um estúdio para editar vídeos.</p>
+        <p class="card__meta">v0.1.1<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Universal</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/shotport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/shotport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="card" id="app-pocketport" data-category="midia" style="--app:#10B981">
+        <div class="card__top">
+          <div class="card__icon"><img src="assets/icons/pocketport.160.png" width="72" height="72" alt="Pocketport" loading="lazy" decoding="async"></div>
+          <span class="pill pill--released">Lançado</span>
+        </div>
+        <p class="eyebrow eyebrow--muted">Mídia e arquivos</p>
+        <h3 class="card__name">Pocketport</h3>
+        <p class="card__desc">Arraste arquivos entre o Mac e celulares Android ou Kindles pelo cabo USB, sem instalar nada no aparelho.</p>
+        <p class="card__meta">v1.0.0<span aria-hidden="true">·</span>macOS 15+<span aria-hidden="true">·</span>Apple Silicon</p>
+        <div class="card__actions">
+          <a class="action action--primary" href="https://github.com/LucasrsRodrigues/pocketport/releases/latest">Baixar .dmg <span aria-hidden="true">↓</span></a>
+          <a class="action" href="https://github.com/LucasrsRodrigues/pocketport">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+        <!-- /build:cards -->
+          <article class="card card--soon" data-category="dev">
+            <div class="card__top">
+              <svg class="card__icon card__icon--placeholder" width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+                <rect x="1" y="1" width="70" height="70" rx="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <circle cx="36" cy="36" r="24" fill="none" stroke="currentColor" stroke-width="5"/>
+                <text x="36" y="43" text-anchor="middle" font-size="20" fill="currentColor">?</text>
+              </svg>
+              <span class="pill pill--soon">Em breve</span>
+            </div>
+            <p class="eyebrow eyebrow--muted">Próximo Port</p>
+            <h3 class="card__name">Containers e Linux</h3>
+            <p class="card__desc">Docker e Compose num app leve, com uma máquina Linux embutida e portas fechadas para a rede por padrão. Ainda sem nome.</p>
+            <p class="card__meta card__meta--end">Em planejamento</p>
+          </article>
+          <a class="card card--suggest" data-category="todos" href="https://github.com/LucasrsRodrigues/ports-site/issues/new?template=ideia-de-port.md">
+            <p class="eyebrow">Falta algum?</p>
+            <h3 class="card__name">Qual app do Mac merece um Port?</h3>
+            <p class="card__desc">Conte qual ferramenta você paga, ou queria ter, e por quê. As ideias viram os próximos apps.</p>
+            <span class="card__cta">Sugerir no GitHub <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--sunken" id="familia" aria-labelledby="fam-title">
+      <div class="container family">
+        <div class="family__intro">
+          <p class="eyebrow">A família</p>
+          <h2 id="fam-title" class="h2">Uma família, não uma pilha de apps.</h2>
+          <p class="lead">Os Ports dividem o mesmo jeito de funcionar e conversam entre si. Quem aprende um já sabe usar o próximo.</p>
+        </div>
+        <ul class="links">
+          <li class="link reveal">
+            <div class="link__icons"><img src="assets/icons/keyport.160.png" width="48" height="48" alt="Keyport" loading="lazy"><img src="assets/icons/clipport.160.png" width="48" height="48" alt="Clipport" loading="lazy"></div>
+            <div><h3>Senhas não vazam pelo histórico <span class="tag tag--now">Hoje</span></h3><p>Códigos copiados no Keyport saem marcados como sensíveis, e o Clipport não guarda nada marcado assim.</p></div>
+          </li>
+          <li class="link reveal">
+            <div class="link__icons"><img src="assets/icons/shotport.160.png" width="48" height="48" alt="Shotport" loading="lazy"></div>
+            <div><h3>Capturas automatizáveis <span class="tag tag--now">Hoje</span></h3><p>Links shotport:// e ações no app Atalhos disparam capturas a partir de qualquer outro app ou script.</p></div>
+          </li>
+          <li class="link reveal">
+            <div class="link__icons"><img src="assets/icons/shellport.160.png" width="48" height="48" alt="Shellport" loading="lazy"><img src="assets/icons/wireport.160.png" width="48" height="48" alt="Wireport" loading="lazy"><img src="assets/icons/keyport.160.png" width="48" height="48" alt="Keyport" loading="lazy"></div>
+            <div><h3>Mesmo jeito de usar <span class="tag tag--now">Hoje</span></h3><p>Ícone na barra de menu, ⌘K para buscar tudo, atalho global e visual claro ou escuro em todos.</p></div>
+          </li>
+          <li class="link reveal">
+            <div class="link__icons"><img src="assets/icons/wireport.160.png" width="48" height="48" alt="Wireport" loading="lazy"><img src="assets/icons/toolport.160.png" width="48" height="48" alt="Toolport" loading="lazy"></div>
+            <div><h3>Do HTTP à ferramenta certa <span class="tag tag--plan">No plano</span></h3><p>A resposta JSON do Wireport vai abrir direto no formatador e no gerador de tipos do Toolport.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="instalar" aria-labelledby="ins-title">
+      <div class="container">
+        <p class="eyebrow">Instalar</p>
+        <h2 id="ins-title" class="h2 h2--wide">Três passos, nenhum cadastro.</h2>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">1</span><h3>Baixe o .dmg</h3><p>Cada card leva à página de releases do app no GitHub. Os .dmg são universais (Intel e Apple Silicon), salvo indicação no card.</p></li>
+          <li class="step reveal"><span class="step__n">2</span><h3>Arraste para Aplicativos</h3><p>Abra o .dmg e arraste o app para a pasta Aplicativos, como qualquer app de Mac.</p></li>
+          <li class="step reveal"><span class="step__n">3</span><h3>Abra pela primeira vez</h3><p>Os apps ainda não são notarizados pela Apple. Na primeira vez, clique com o botão direito no app e escolha Abrir. Ou rode no Terminal:</p>
+            <div class="code"><code data-code>xattr -dr com.apple.quarantine /Applications/Keyport.app</code><button class="code__copy" type="button" data-copy hidden>Copiar</button><span class="sr-only" aria-live="polite" data-copy-status></span></div>
+          </li>
+        </ol>
+        <p class="note">Requisitos: macOS 15 Sequoia ou mais novo. Meetport e Mailport pedem macOS 26.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="#topo" aria-label="Ports, voltar ao topo">
+            <svg class="logo__mark" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="14" cy="14" r="7" fill="currentColor" fill-opacity=".18"/></svg>
+            <span>Ports</span>
+          </a>
+          <p>Apps nativos para Mac, feitos no Brasil por Lucas Rodrigues.</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col footer__col--apps">
+            <p class="eyebrow eyebrow--muted">Apps</p>
+            <div class="footer__apps">
+          <!-- build:footer-apps -->
+        <ul><li><a href="#app-shellport">Shellport</a></li><li><a href="#app-wireport">Wireport</a></li><li><a href="#app-toolport">Toolport</a></li><li><a href="#app-keyport">Keyport</a></li><li><a href="#app-safeport">Safeport</a></li></ul>
+          <ul><li><a href="#app-clipport">Clipport</a></li><li><a href="#app-meetport">Meetport</a></li><li><a href="#app-mailport">Mailport</a></li><li><a href="#app-shotport">Shotport</a></li><li><a href="#app-pocketport">Pocketport</a></li></ul>
+        <!-- /build:footer-apps -->
+            </div>
+          </div>
+          <div class="footer__col">
+            <p class="eyebrow eyebrow--muted">Projeto</p>
+            <ul>
+              <li><a href="https://github.com/LucasrsRodrigues">GitHub <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/LucasrsRodrigues/ports-site">Código deste site <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.gnu.org/licenses/gpl-3.0.html">Licença GPL-3.0 <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://github.com/LucasrsRodrigues/ports-site/issues/new?template=ideia-de-port.md">Sugerir um Port <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Ports · código aberto sob GPL-3.0</p>
+        <p>Sem cookies, sem rastreamento.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
